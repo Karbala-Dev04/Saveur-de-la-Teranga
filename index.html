@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- Meta tags pour le responsive et l'encodage -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Saveurs du Teranga - Restaurant sénégalais moderne proposant une cuisine authentique et délicieuse">
+    
+    <title>Saveurs du Teranga - Restaurant Sénégalais</title>
+    
+    <!-- Bootstrap 5 CSS via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome pour les icônes réseaux sociaux -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts - Police élégante -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS personnalisé -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ========== NAVBAR FIXE ========== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top navbar-custom">
+        <div class="container-fluid">
+            <!-- Logo du restaurant -->
+            <a class="navbar-brand fw-bold" href="#accueil">
+                <i class="fas fa-utensils me-2"></i>Saveurs du Teranga
+            </a>
+            
+            <!-- Bouton toggle pour mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- Menu de navigation -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#accueil">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#apropos">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== SECTION HERO ========== -->
+    <section id="accueil" class="hero-section">
+        <div class="hero-overlay"></div>
+        <img src="img/hero.jpg" alt="Plat sénégalais - Thieboudienne" class="hero-image">
+        <div class="hero-content">
+            <h1 class="hero-title">Découvrez les vraies saveurs du Sénégal</h1>
+            <p class="hero-subtitle">Une cuisine authentique, généreuse et pleine de saveurs</p>
+            <a href="#menu" class="btn btn-hero">Voir le Menu</a>
+        </div>
+    </section>
+
+    <!-- ========== SECTION MENU ========== -->
+    <section id="menu" class="menu-section py-5">
+        <div class="container">
+            <!-- Titre de la section -->
+            <div class="text-center mb-5">
+                <h2 class="section-title">Notre Menu</h2>
+                <p class="section-subtitle">Découvrez nos plats traditionnels préparés avec passion</p>
+            </div>
+
+            <!-- Grille de plats -->
+            <div class="row g-4">
+                <!-- Plat 1: Thiebou Djeune -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100">
+                        <img src="img/thieboudienne.jpg" class="card-img-top" alt="Thiebou Djeune">
+                        <div class="card-body">
+                            <h5 class="card-title">Thiebou Djeune</h5>
+                            <p class="card-text">Riz aux poissons avec légumes, tomate et épices. Le plat national du Sénégal, savoureux et riche en saveurs.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">8 500 FCFA</span>
+                                <button class="btn btn-sm btn-order">Commander</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plat 2: Yassa Poulet -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100">
+                        <img src="img/yassa.webp" class="card-img-top" alt="Yassa Poulet">
+                        <div class="card-body">
+                            <h5 class="card-title">Yassa Poulet</h5>
+                            <p class="card-text">Poulet mariné aux oignons, citron et moutarde. Un classique sénégalais tendre et savoureux, accompagné de riz.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">7 500 FCFA</span>
+                                <button class="btn btn-sm btn-order">Commander</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plat 3: Mafé -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100">
+                        <img src="img/mafe.jpg" class="card-img-top" alt="Mafé">
+                        <div class="card-body">
+                            <h5 class="card-title">Mafé</h5>
+                            <p class="card-text">Viande ou poisson dans une sauce riche à base d'arachide. Un plat réconfortant et délicieux, servi avec du riz.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">8 000 FCFA</span>
+                                <button class="btn btn-sm btn-order">Commander</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plat 4: Soupou Kandja -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100">
+                        <img src="img/soupou_kandja.webp" class="card-img-top" alt="Soupou Kandja">
+                        <div class="card-body">
+                            <h5 class="card-title">Soupou Kandja</h5>
+                            <p class="card-text">Sauce au gombo avec viande ou poisson, préparée à l'huile rouge. Un plat savoureux et traditionnel du Sénégal.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">7 800 FCFA</span>
+                                <button class="btn btn-sm btn-order">Commander</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plat 5: Domoda -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100">
+                        <img src="img/domoda.webp" class="card-img-top" alt="Domoda">
+                        <div class="card-body">
+                            <h5 class="card-title">Domoda</h5>
+                            <p class="card-text">Boulettes de viande ou poisson dans une sauce à base d'arachide. Tendre, savoureux et accompagné de riz blanc.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">7 500 FCFA</span>
+                                <button class="btn btn-sm btn-order">Commander</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plat 6: Mbaxalou Saloum -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100">
+                        <img src="img/mbaxalou.jpg" class="card-img-top" alt="Mbaxalou Saloum">
+                        <div class="card-body">
+                            <h5 class="card-title">Mbaxalou Saloum</h5>
+                            <p class="card-text">Viande hachée mélangée à des épices et des légumes. Un plat savoureux et copieux, servi avec du riz ou du couscous.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">8 200 FCFA</span>
+                                <button class="btn btn-sm btn-order">Commander</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECTION À PROPOS ========== -->
+    <section id="apropos" class="about-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Colonne texte -->
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="section-title">À propos de nous</h2>
+                    <p class="about-text">
+                        Bienvenue à <strong>Saveurs du Teranga</strong>, votre destination culinaire pour découvrir l'authentique cuisine sénégalaise. 
+                        Depuis notre ouverture, nous nous engageons à vous offrir une expérience gastronomique inoubliable en mettant en avant 
+                        les saveurs traditionnelles du Sénégal.
+                    </p>
+                    <p class="about-text">
+                        Notre équipe de chefs passionnés prépare chaque plat avec des ingrédients frais et de qualité, en respectant les recettes 
+                        ancestrales sénégalaises. Nous croyons que la cuisine est un art de partage et de convivialité, et c'est pourquoi nous 
+                        vous accueillons comme une famille.
+                    </p>
+                    <p class="about-text">
+                        La cuisine sénégalaise est réputée pour sa richesse, ses saveurs généreuses et ses techniques culinaires raffinées. 
+                        Chaque plat raconte une histoire, celle du Sénégal, de sa culture et de ses traditions. Venez vivre cette expérience 
+                        authentique avec nous et laissez-vous transporter par les saveurs du Teranga.
+                    </p>
+                </div>
+
+                <!-- Colonne image -->
+                <div class="col-lg-6">
+                    <div class="about-image-container">
+                        <img src="img/hero.jpg" alt="Cuisine sénégalaise" class="img-fluid rounded-lg shadow">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECTION CONTACT ========== -->
+    <section id="contact" class="contact-section py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Colonne informations -->
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="section-title">Nous Contacter</h2>
+                    
+                    <!-- Adresse -->
+                    <div class="contact-info mb-4">
+                        <h5 class="contact-subtitle">
+                            <i class="fas fa-map-marker-alt me-2"></i>Adresse
+                        </h5>
+                        <p>123 Avenue Cheikh Anta Diop<br>Dakar, Sénégal</p>
+                    </div>
+
+                    <!-- Téléphone -->
+                    <div class="contact-info mb-4">
+                        <h5 class="contact-subtitle">
+                            <i class="fas fa-phone me-2"></i>Téléphone
+                        </h5>
+                        <p><a href="tel:+221771234567" class="contact-link">+221 77 123 45 67</a></p>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="contact-info mb-4">
+                        <h5 class="contact-subtitle">
+                            <i class="fas fa-envelope me-2"></i>Email
+                        </h5>
+                        <p><a href="mailto:info@saveursteranga.sn" class="contact-link">info@saveursteranga.sn</a></p>
+                    </div>
+
+                    <!-- Horaires -->
+                    <div class="contact-info">
+                        <h5 class="contact-subtitle">
+                            <i class="fas fa-clock me-2"></i>Horaires
+                        </h5>
+                        <p>
+                            Lundi - Vendredi: 11h00 - 22h00<br>
+                            Samedi - Dimanche: 12h00 - 23h00
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Colonne formulaire -->
+                <div class="col-lg-6">
+                    <h3 class="mb-4">Envoyez-nous un message</h3>
+                    <form class="contact-form">
+                        <!-- Champ nom -->
+                        <div class="mb-3">
+                            <label for="nom" class="form-label">Nom complet</label>
+                            <input type="text" class="form-control" id="nom" name="nom" placeholder="Votre nom" required>
+                        </div>
+
+                        <!-- Champ email -->
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Adresse email</label>
+                            <input type="email" class="form-control" id="email" name="email" placeholder="votre.email@exemple.com" required>
+                        </div>
+
+                        <!-- Champ sujet -->
+                        <div class="mb-3">
+                            <label for="sujet" class="form-label">Sujet</label>
+                            <input type="text" class="form-control" id="sujet" name="sujet" placeholder="Sujet de votre message" required>
+                        </div>
+
+                        <!-- Champ message -->
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+                        </div>
+
+                        <!-- Bouton d'envoi -->
+                        <button type="submit" class="btn btn-submit w-100">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer-section">
+        <div class="container py-5">
+            <div class="row">
+                <!-- Colonne 1: À propos -->
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5 class="footer-title">Saveurs du Teranga</h5>
+                    <p class="footer-text">
+                        Découvrez l'authentique cuisine sénégalaise dans une atmosphère chaleureuse et accueillante.
+                    </p>
+                </div>
+
+                <!-- Colonne 2: Liens rapides -->
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5 class="footer-title">Liens Rapides</h5>
+                    <ul class="footer-links">
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 3: Réseaux sociaux -->
+                <div class="col-md-4">
+                    <h5 class="footer-title">Suivez-nous</h5>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" title="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://whatsapp.com" target="_blank" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ligne de séparation -->
+            <hr class="my-4">
+
+            <!-- Copyright -->
+            <div class="text-center">
+                <p class="footer-copyright">
+                    &copy; 2024 Saveurs du Teranga. Tous droits réservés. | Conçu avec <i class="fas fa-heart text-danger"></i> pour la cuisine sénégalaise
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Script personnalisé pour les interactions -->
+    <script>
+        // Smooth scroll pour les liens d'ancrage
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Gestion du formulaire de contact
+        const contactForm = document.querySelector('.contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Merci pour votre message ! Nous vous répondrons bientôt.');
+                this.reset();
+            });
+        }
+
+        // Gestion des boutons "Commander"
+        document.querySelectorAll('.btn-order').forEach(button => {
+            button.addEventListener('click', function() {
+                const dishName = this.closest('.card-menu').querySelector('.card-title').textContent;
+                alert(`Merci ! ${dishName} a été ajouté à votre commande.`);
+            });
+        });
+    </script>
+</body>
+</html>
